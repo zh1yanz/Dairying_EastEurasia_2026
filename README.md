@@ -1,7 +1,9 @@
 # Dairying Shaped Dietary Boundaries in Ancient East Eurasia
-This repository contains the data and scripts for the metaproteomic analyses and visualization in Zhang et al. (2026), in press.
+This repository contains the data and scripts for the metaproteomic analyses and visualization in Zhang et al. (2027), in press.
 
 ### Original publication
+
+DOI: 10.1038/s41586-026-11523-2
 
 ### Authors
 Zhiyan Zhang, Yueguang Yang, Dexin Cong, Minghui Wang, Lipeng Lu, Qiurong Ruan, Jie Zhang, Alipujiang Niyazi, Jianjun Yu, Wenying Li, Xingjun Hu, Yongqiang Wang, Guoke Chen, Yishi Yang,  Shuicheng Li, Jianing He, Ruilin Mao, Qiang Ma, Xiaoli Qin, Qian Han, Xuesong Pei, Jing Shao, Zhouyong Sun, Ruitong Yao, Yan Pan, YiHsien Lin, Yao Zhang, Christina Warinner*, Chao Ning*, Xiaohong Wu*
